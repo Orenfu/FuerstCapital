@@ -4,4 +4,4 @@ Static one-page site for fuerstcapital.com. Everything is in `index.html`; there
 
 - `CNAME` points GitHub Pages at fuerstcapital.com.
 - The inquiry form posts to FormSubmit and needs a one-time email confirmation on first use.
-- `index.html` carries `<meta name="robots" content="noindex">` until the bracketed placeholders in the footer are filled in. Remove that line at launch.
+- `index.html` carries `<meta name="robots" content="noindex">` until the legal entity line and the disclaimer wording are approved by fund counsel. Remove that line at launch.
